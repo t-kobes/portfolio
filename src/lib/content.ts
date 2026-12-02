@@ -118,7 +118,7 @@ export const content: Record<Locale, Content> = {
     facts: [
       "Табыс — собственный B2B-продукт, запущен и работает",
       "CTO платформы KazTeenCommunity",
-      "4 хакатона, лучший результат — AITK: 20 из 72, соло",
+      "4 хакатона, лучший результат — DC HACK 2026: топ-3 из 50, соло",
       "Волонтёр UNICEF Kazakhstan",
     ],
     projects: {
@@ -173,9 +173,9 @@ export const content: Record<Locale, Content> = {
         {
           name: "Snow School и Kazakhstan Travel",
           tagline: "Два сайта для реального заказчика за один день",
-          status: "Хакатон · DC HACK 2026",
+          status: "Топ-3 из 50 · DC HACK 2026",
           description:
-            "Соло сделал обе задачи хакатона для одного заказчика — туркомпании Kazakhstan Travel и её школы сноуборда. Оба сайта в продакшене: запись на уроки с AI-подбором и редизайн сайта туров на двух языках.",
+            "Финалист и топ-3 из 50 участников — заказчик отдельно отметил работу. Соло сделал обе задачи хакатона для туркомпании Kazakhstan Travel и её школы сноуборда; оба сайта в продакшене: запись на уроки с AI-подбором и редизайн сайта туров на двух языках.",
           highlights: [
             "Запись в 3 шага с живым ски-пассом: цена по прайсу школы, QR-код в WhatsApp, заявки в Supabase с RLS и панель школы со статусами",
             "AI-подбор урока на Gemini: структурированный ответ, параллельные модели и запасной подбор по правилам — цену AI не выдумает",
@@ -333,7 +333,7 @@ export const content: Record<Locale, Content> = {
     facts: [
       "Tabys — my own B2B product, launched and running",
       "CTO of the KazTeenCommunity platform",
-      "4 hackathons, best result — AITK: 20th of 72, solo",
+      "4 hackathons, best result — DC HACK 2026: top 3 of 50, solo",
       "UNICEF Kazakhstan volunteer",
     ],
     projects: {
@@ -388,9 +388,9 @@ export const content: Record<Locale, Content> = {
         {
           name: "Snow School & Kazakhstan Travel",
           tagline: "Two websites for a real client in one day",
-          status: "Hackathon · DC HACK 2026",
+          status: "Top 3 of 50 · DC HACK 2026",
           description:
-            "Solo, I built both hackathon tasks for one client — the Kazakhstan Travel tour company and its snowboard school. Both sites are in production: lesson booking with an AI picker and a bilingual redesign of the tours website.",
+            "Finalist and top 3 of 50 participants — the client singled out my work. Solo, I built both hackathon tasks for the Kazakhstan Travel tour company and its snowboard school; both sites are in production: lesson booking with an AI picker and a bilingual redesign of the tours website.",
           highlights: [
             "3-step booking with a live ski pass: prices from the school's price list, a QR code to WhatsApp, bookings in Supabase with RLS and a status-based admin panel",
             "AI lesson picker on Gemini: structured output, parallel models and a rule-based fallback — the AI can't make up a price",
