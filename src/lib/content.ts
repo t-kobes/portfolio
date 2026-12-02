@@ -81,6 +81,7 @@ const phone = "+7 705 965 6076";
 const tabysApp = "https://kaspi-seller-miniapp.vercel.app";
 const tabysBot = "https://t.me/TabysApp_bot";
 const tabysCode = "https://github.com/t-kobes/TabysApp-Saas";
+const tabysMiniAppCode = "https://github.com/t-kobes/tabys-miniapp";
 const careerVerseApp = "https://careerverse-web-tau.vercel.app";
 const careerVerseCode = "https://github.com/t-kobes/CareerVerse";
 const cityPulseCode = "https://github.com/t-kobes/citypulse-ai";
@@ -150,7 +151,8 @@ export const content: Record<Locale, Content> = {
           links: [
             { href: tabysApp, label: "Открыть приложение" },
             { href: tabysBot, label: "Бот в Telegram" },
-            { href: tabysCode, label: "Код на GitHub" },
+            { href: tabysCode, label: "Код бэкенда" },
+            { href: tabysMiniAppCode, label: "Код Mini App" },
           ],
         },
         {
@@ -365,7 +367,8 @@ export const content: Record<Locale, Content> = {
           links: [
             { href: tabysApp, label: "Open the app" },
             { href: tabysBot, label: "Telegram bot" },
-            { href: tabysCode, label: "Code on GitHub" },
+            { href: tabysCode, label: "Backend code" },
+            { href: tabysMiniAppCode, label: "Mini App code" },
           ],
         },
         {
