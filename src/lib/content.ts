@@ -83,6 +83,7 @@ const tabysCode = "https://github.com/t-kobes/TabysApp-Saas";
 const tabysMiniAppCode = "https://github.com/t-kobes/tabys-miniapp";
 const careerVerseApp = "https://careerverse-web-tau.vercel.app";
 const careerVerseCode = "https://github.com/t-kobes/CareerVerse";
+const cityPulseApp = "https://city-pulseai.vercel.app";
 const cityPulseCode = "https://github.com/t-kobes/citypulse-ai";
 const snowSchoolApp = "https://snow-school-almaty.vercel.app";
 const snowSchoolCode = "https://github.com/t-kobes/snow-school";
@@ -191,17 +192,20 @@ export const content: Record<Locale, Content> = {
         },
         {
           name: "CityPulse AI",
-          tagline: "Дашборд умного города · мой первый хакатон",
-          status: "AITK 2026 · 72 команды",
+          tagline: "Ситуационный центр качества воздуха Алматы",
+          status: "Первый хакатон → продукт",
           description:
-            "Первый хакатон: всю работу — код, деплой и питч — сделал один, на старом ноутбуке и без платных подписок на нейросети. Мониторинг Алматы по районам: качество воздуха и трафик, ИИ находит аномалии, объясняет их и отвечает на вопросы в чате. Сейчас проект проходит реновацию.",
+            "Начинался на моём первом хакатоне — AITK 2026, 72 команды: всё делал один, на старом ноутбуке и без платных подписок на нейросети. Через полгода пересобрал с нуля: реальные станции Казгидромета и AirKaz по восьми районам, инциденты, разбор причин смога и поручения городским службам.",
           highlights: [
-            "Движок детекции аномалий по порогам PM2.5 и скорости трафика → алерты в AI-диспетчер",
-            "ИИ-инсайты и чат-ассистент по метрикам города через Gemini API",
-            "Мониторинг по районам Алматы и обновление данных каждые 15 секунд",
+            "Сбор данных каждые 10 минут через pg_cron: станции привязываются к районам по границам OpenStreetMap",
+            "Инциденты с гистерезисом, прогнозное предупреждение о смоге и учения для отработки действий",
+            "Разбор причин по погоде — штиль, инверсия, слой перемешивания; ИИ отвечает по схеме, есть запасные правила",
           ],
-          stack: ["JavaScript", "Node.js", "Express", "Supabase", "Gemini API", "Chart.js"],
-          links: [{ href: cityPulseCode, label: "Код на GitHub" }],
+          stack: ["Next.js 16", "TypeScript", "Supabase", "MapLibre", "Gemini API", "Vercel"],
+          links: [
+            { href: cityPulseApp, label: "Открыть CityPulse" },
+            { href: cityPulseCode, label: "Код на GitHub" },
+          ],
         },
         {
           name: "KazTeenCommunity",
@@ -406,17 +410,20 @@ export const content: Record<Locale, Content> = {
         },
         {
           name: "CityPulse AI",
-          tagline: "Smart city dashboard · my first hackathon",
-          status: "AITK 2026 · 72 teams",
+          tagline: "Air-quality situation room for Almaty",
+          status: "First hackathon → product",
           description:
-            "My first hackathon: I did all the work — code, deployment and pitch — myself, on an old laptop and without any paid AI subscriptions. District-level monitoring of Almaty: air quality and traffic; AI detects anomalies, explains them and answers questions in a chat. The project is now being rebuilt.",
+            "Started at my first hackathon — AITK 2026, 72 teams — where I did everything myself, on an old laptop and without any paid AI subscriptions. Six months later I rebuilt it from scratch: real Kazhydromet and AirKaz stations across eight districts, incidents, smog cause analysis and assignments to city services.",
           highlights: [
-            "Anomaly detection engine on PM2.5 and traffic-speed thresholds → alerts to an AI dispatcher",
-            "AI insights and a chat assistant over city metrics via the Gemini API",
-            "District-level monitoring across Almaty with data refreshed every 15 seconds",
+            "Data collected every 10 minutes via pg_cron; stations are mapped to districts by OpenStreetMap boundaries",
+            "Incidents with hysteresis, a smog forecast warning and drills to rehearse the response",
+            "Weather-based cause analysis — calm, inversion, mixing height; the AI answers to a schema, with a rule-based fallback",
           ],
-          stack: ["JavaScript", "Node.js", "Express", "Supabase", "Gemini API", "Chart.js"],
-          links: [{ href: cityPulseCode, label: "Code on GitHub" }],
+          stack: ["Next.js 16", "TypeScript", "Supabase", "MapLibre", "Gemini API", "Vercel"],
+          links: [
+            { href: cityPulseApp, label: "Open CityPulse" },
+            { href: cityPulseCode, label: "Code on GitHub" },
+          ],
         },
         {
           name: "KazTeenCommunity",
