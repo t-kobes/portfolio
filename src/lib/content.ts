@@ -83,7 +83,7 @@ const tabysBot = "https://t.me/kaspi_calc_bot";
 const tabysCode = "https://github.com/t-kobes/TabysApp-Saas";
 const careerVerseApp = "https://careerverse-web-tau.vercel.app";
 const careerVerseCode = "https://github.com/t-kobes/CareerVerse";
-const cityPulseCode = "https://github.com/t-kobes/CityPulse_Ai_Hackaton";
+const cityPulseCode = "https://github.com/t-kobes/citypulse-ai";
 const snowSchoolApp = "https://snow-school-almaty.vercel.app";
 const snowSchoolCode = "https://github.com/t-kobes/snow-school";
 const almatyTravelApp = "https://almaty-travel-redesign.vercel.app";
@@ -155,14 +155,14 @@ export const content: Record<Locale, Content> = {
         },
         {
           name: "CareerVerse",
-          tagline: "Геймифицированная платформа развития карьеры",
+          tagline: "Профориентация для школьников Казахстана · CTO",
           status: "Живое демо",
           description:
-            "Пользователь прокачивает профессию как персонажа в игре: уровни, XP, монеты, адаптивные тесты. Полный цикл — от схемы данных до продакшена на Vercel.",
+            "Разговор с ИИ вместо теста с вариантами ответов: каждый следующий вопрос строится на предыдущем ответе, а на выходе — профессии из каталога на 102 позиции, зарплаты и спрос по РК. Как CTO вёл архитектуру и технические решения, первую версию бэкенда написал сам.",
           highlights: [
-            "Начисление наград защищено от race conditions интерактивными транзакциями Prisma",
+            "Бэкенд на NestJS и Prisma: начисление наград защищено от race conditions интерактивными транзакциями",
             "Дашборд без N+1 — единый агрегирующий запрос",
-            "Авторизация через Supabase JWT, стриминг результатов по SSE",
+            "Соответствие закону РК об ИИ: согласие перед тестом, маркировка сгенерированного контента, никаких контактов подростков",
           ],
           stack: ["NestJS", "Prisma", "PostgreSQL", "Supabase", "Next.js", "Vercel"],
           links: [
@@ -191,16 +191,16 @@ export const content: Record<Locale, Content> = {
         },
         {
           name: "CityPulse AI",
-          tagline: "Дашборд умного города с ИИ-детекцией аномалий",
-          status: "Хакатон",
+          tagline: "Дашборд умного города · мой первый хакатон",
+          status: "AITK 2026 · 72 команды",
           description:
-            "Мониторинг Алматы в реальном времени: качество воздуха, скорость трафика и состояние системы по районам. ИИ находит аномалии, объясняет их и отвечает на вопросы о метриках города в чате.",
+            "Первый хакатон: всю работу — код, деплой и питч — сделал один, на старом ноутбуке и без платных подписок на нейросети. Мониторинг Алматы по районам: качество воздуха и трафик, ИИ находит аномалии, объясняет их и отвечает на вопросы в чате. Сейчас проект проходит реновацию.",
           highlights: [
             "Движок детекции аномалий по порогам PM2.5 и скорости трафика → алерты в AI-диспетчер",
             "ИИ-инсайты и чат-ассистент по метрикам города через Gemini API",
             "Мониторинг по районам Алматы и обновление данных каждые 15 секунд",
           ],
-          stack: ["React 19", "TypeScript", "Recharts", "Gemini API", "Node.js"],
+          stack: ["JavaScript", "Node.js", "Express", "Supabase", "Gemini API", "Chart.js"],
           links: [{ href: cityPulseCode, label: "Код на GitHub" }],
         },
         {
@@ -370,14 +370,14 @@ export const content: Record<Locale, Content> = {
         },
         {
           name: "CareerVerse",
-          tagline: "Gamified career development platform",
+          tagline: "Career guidance for school students in Kazakhstan · CTO",
           status: "Live demo",
           description:
-            "Users level up a profession like a game character: levels, XP, coins, adaptive tests. Full cycle — from data schema to production on Vercel.",
+            "A conversation with AI instead of a multiple-choice test: each question builds on the previous answer, and the result is a set of professions from a 102-item catalogue with salaries and demand in Kazakhstan. As CTO I led the architecture and technical decisions and wrote the first version of the backend myself.",
           highlights: [
-            "Reward accrual protected from race conditions with Prisma interactive transactions",
+            "NestJS and Prisma backend: reward accrual protected from race conditions with interactive transactions",
             "N+1-free dashboard via a single aggregated query",
-            "Supabase JWT auth, result streaming over SSE",
+            "Compliant with Kazakhstan's AI law: consent before the test, labelling of generated content, no contact data collected from teenagers",
           ],
           stack: ["NestJS", "Prisma", "PostgreSQL", "Supabase", "Next.js", "Vercel"],
           links: [
@@ -406,16 +406,16 @@ export const content: Record<Locale, Content> = {
         },
         {
           name: "CityPulse AI",
-          tagline: "Smart city dashboard with AI anomaly detection",
-          status: "Hackathon",
+          tagline: "Smart city dashboard · my first hackathon",
+          status: "AITK 2026 · 72 teams",
           description:
-            "Real-time monitoring of Almaty: air quality, traffic speed and system health by district. AI detects anomalies, explains them and answers questions about city metrics in a chat.",
+            "My first hackathon: I did all the work — code, deployment and pitch — myself, on an old laptop and without any paid AI subscriptions. District-level monitoring of Almaty: air quality and traffic; AI detects anomalies, explains them and answers questions in a chat. The project is now being rebuilt.",
           highlights: [
             "Anomaly detection engine on PM2.5 and traffic-speed thresholds → alerts to an AI dispatcher",
             "AI insights and a chat assistant over city metrics via the Gemini API",
             "District-level monitoring across Almaty with data refreshed every 15 seconds",
           ],
-          stack: ["React 19", "TypeScript", "Recharts", "Gemini API", "Node.js"],
+          stack: ["JavaScript", "Node.js", "Express", "Supabase", "Gemini API", "Chart.js"],
           links: [{ href: cityPulseCode, label: "Code on GitHub" }],
         },
         {
