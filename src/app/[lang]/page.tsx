@@ -151,7 +151,7 @@ export default async function Home({
             <ProjectCard
               key={p.name}
               project={p}
-              wide={i === 0 || i === c.projects.items.length - 1}
+              wide={i === 0 || (i === c.projects.items.length - 1 && i % 2 === 1)}
             />
           ))}
         </div>

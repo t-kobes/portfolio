@@ -84,6 +84,10 @@ const tabysCode = "https://github.com/t-kobes/TabysApp-Saas";
 const careerVerseApp = "https://careerverse-web-tau.vercel.app";
 const careerVerseCode = "https://github.com/t-kobes/CareerVerse";
 const cityPulseCode = "https://github.com/t-kobes/CityPulse_Ai_Hackaton";
+const snowSchoolApp = "https://snow-school-almaty.vercel.app";
+const snowSchoolCode = "https://github.com/t-kobes/snow-school";
+const almatyTravelApp = "https://almaty-travel-redesign.vercel.app";
+const almatyTravelCode = "https://github.com/t-kobes/almaty-travel";
 
 export const content: Record<Locale, Content> = {
   ru: {
@@ -114,7 +118,7 @@ export const content: Record<Locale, Content> = {
     facts: [
       "Табыс — собственный B2B-продукт, запущен и работает",
       "CTO платформы KazTeenCommunity",
-      "3 хакатона, лучший результат — AITK: 20 из 72, соло",
+      "4 хакатона, лучший результат — AITK: 20 из 72, соло",
       "Волонтёр UNICEF Kazakhstan",
     ],
     projects: {
@@ -164,6 +168,25 @@ export const content: Record<Locale, Content> = {
           links: [
             { href: careerVerseApp, label: "Открыть демо" },
             { href: careerVerseCode, label: "Код на GitHub" },
+          ],
+        },
+        {
+          name: "Snow School и Kazakhstan Travel",
+          tagline: "Два сайта для реального заказчика за один день",
+          status: "Хакатон · DC HACK 2026",
+          description:
+            "Соло сделал обе задачи хакатона для одного заказчика — туркомпании Kazakhstan Travel и её школы сноуборда. Оба сайта в продакшене: запись на уроки с AI-подбором и редизайн сайта туров на двух языках.",
+          highlights: [
+            "Запись в 3 шага с живым ски-пассом: цена по прайсу школы, QR-код в WhatsApp, заявки в Supabase с RLS и панель школы со статусами",
+            "AI-подбор урока на Gemini: структурированный ответ, параллельные модели и запасной подбор по правилам — цену AI не выдумает",
+            "Сайт туров RU/EN с автоопределением языка, SVG-схема маршрутов и конструктор поездки с готовой заявкой в WhatsApp",
+          ],
+          stack: ["Next.js 16", "TypeScript", "Supabase", "Gemini API", "Tailwind CSS", "Vercel"],
+          links: [
+            { href: snowSchoolApp, label: "Открыть Snow School" },
+            { href: almatyTravelApp, label: "Kazakhstan Travel" },
+            { href: snowSchoolCode, label: "Код Snow School" },
+            { href: almatyTravelCode, label: "Код Kazakhstan Travel" },
           ],
         },
         {
@@ -310,7 +333,7 @@ export const content: Record<Locale, Content> = {
     facts: [
       "Tabys — my own B2B product, launched and running",
       "CTO of the KazTeenCommunity platform",
-      "3 hackathons, best result — AITK: 20th of 72, solo",
+      "4 hackathons, best result — AITK: 20th of 72, solo",
       "UNICEF Kazakhstan volunteer",
     ],
     projects: {
@@ -360,6 +383,25 @@ export const content: Record<Locale, Content> = {
           links: [
             { href: careerVerseApp, label: "Open the demo" },
             { href: careerVerseCode, label: "Code on GitHub" },
+          ],
+        },
+        {
+          name: "Snow School & Kazakhstan Travel",
+          tagline: "Two websites for a real client in one day",
+          status: "Hackathon · DC HACK 2026",
+          description:
+            "Solo, I built both hackathon tasks for one client — the Kazakhstan Travel tour company and its snowboard school. Both sites are in production: lesson booking with an AI picker and a bilingual redesign of the tours website.",
+          highlights: [
+            "3-step booking with a live ski pass: prices from the school's price list, a QR code to WhatsApp, bookings in Supabase with RLS and a status-based admin panel",
+            "AI lesson picker on Gemini: structured output, parallel models and a rule-based fallback — the AI can't make up a price",
+            "RU/EN tours site with automatic language detection, an SVG route map and a trip builder that sends a ready request to WhatsApp",
+          ],
+          stack: ["Next.js 16", "TypeScript", "Supabase", "Gemini API", "Tailwind CSS", "Vercel"],
+          links: [
+            { href: snowSchoolApp, label: "Open Snow School" },
+            { href: almatyTravelApp, label: "Kazakhstan Travel" },
+            { href: snowSchoolCode, label: "Snow School code" },
+            { href: almatyTravelCode, label: "Kazakhstan Travel code" },
           ],
         },
         {
