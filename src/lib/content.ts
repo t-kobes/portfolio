@@ -79,7 +79,7 @@ const telegram = "https://t.me/singersh";
 const phone = "+7 705 965 6076";
 
 const tabysApp = "https://kaspi-seller-miniapp.vercel.app";
-const tabysBot = "https://t.me/kaspi_calc_bot";
+const tabysBot = "https://t.me/TabysApp_bot";
 const tabysCode = "https://github.com/t-kobes/TabysApp-Saas";
 const careerVerseApp = "https://careerverse-web-tau.vercel.app";
 const careerVerseCode = "https://github.com/t-kobes/CareerVerse";
