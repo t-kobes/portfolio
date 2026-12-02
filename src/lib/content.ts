@@ -78,7 +78,6 @@ const github = "https://github.com/t-kobes";
 const telegram = "https://t.me/singersh";
 const phone = "+7 705 965 6076";
 
-const tabysApp = "https://kaspi-seller-miniapp.vercel.app";
 const tabysBot = "https://t.me/TabysApp_bot";
 const tabysCode = "https://github.com/t-kobes/TabysApp-Saas";
 const tabysMiniAppCode = "https://github.com/t-kobes/tabys-miniapp";
@@ -149,8 +148,7 @@ export const content: Record<Locale, Content> = {
             "Gemini API",
           ],
           links: [
-            { href: tabysApp, label: "Открыть приложение" },
-            { href: tabysBot, label: "Бот в Telegram" },
+            { href: tabysBot, label: "Открыть в Telegram" },
             { href: tabysCode, label: "Код бэкенда" },
             { href: tabysMiniAppCode, label: "Код Mini App" },
           ],
@@ -365,8 +363,7 @@ export const content: Record<Locale, Content> = {
             "Gemini API",
           ],
           links: [
-            { href: tabysApp, label: "Open the app" },
-            { href: tabysBot, label: "Telegram bot" },
+            { href: tabysBot, label: "Open in Telegram" },
             { href: tabysCode, label: "Backend code" },
             { href: tabysMiniAppCode, label: "Mini App code" },
           ],
